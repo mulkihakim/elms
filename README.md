@@ -156,7 +156,7 @@ CREATE DATABASE elms_db;
 3. Jalankan aplikasi Spring Boot:
    ```bash
    ./mvnw spring-boot:run
-   ```tamb
+   ```
    * *API Server:* `http://localhost:8080`
    * *Swagger UI:* `http://localhost:8080/swagger-ui.html`
 
